@@ -20,7 +20,7 @@ js-sys = "0.3.69"
 rayon = "1.1.0"
 imgref = "1.9.4"
 futures-channel-preview = "0.3.0-alpha.18"
-ravif = { version = "0.11" }
+ravif = { version = "0.13" }
 base64 = "0.22.1"
 
 # The `console_error_panic_hook` crate provides better debugging of panics by
